@@ -1,1 +1,1 @@
-print("pico")
+print()
